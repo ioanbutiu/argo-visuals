@@ -154,12 +154,13 @@
 
 #metadata {
   font-family: 'Iosevka', monospace;
-  left: 260px;
-  transform: none;
-  width: calc(100vw - 260px);
+  left: 260px !important;
+  transform: none !important;
+  width: calc(100vw - 260px) !important;
   justify-content: center;
   padding: 12px 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  top: 0 !important;
 }
 
 .meta-id {
