@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Argo Profile Sonification</title>
+  </head>
+  <body>
+    <canvas id="canvas"></canvas>
+    <div id="metadata"></div>
+    <div id="annotations"></div>
+
+    <!-- Loading overlay -->
+    <div id="loading" class="overlay">
+      <div class="spinner"></div>
+      <p>Loading profile data...</p>
+    </div>
+
+    <!-- Error message -->
+    <div id="error-message" class="hidden"></div>
+
+    <script type="module" src="/src/sonify/main.ts"></script>
+  </body>
+</html>

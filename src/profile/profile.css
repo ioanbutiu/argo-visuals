@@ -1,0 +1,65 @@
+#metadata {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  pointer-events: none;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 12px;
+  color: rgba(200, 220, 240, 0.8);
+  white-space: nowrap;
+  display: flex;
+  gap: 0;
+  align-items: center;
+}
+
+.meta-id {
+  color: #00e5ff;
+  font-weight: 600;
+}
+
+.meta-loc {
+  color: #8899aa;
+}
+
+.meta-date {
+  color: #8899aa;
+}
+
+.meta-depth {
+  color: #ff9100;
+}
+
+.meta-sep {
+  margin: 0 8px;
+  color: rgba(100, 140, 180, 0.4);
+}
+
+#annotations {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.measurement-annotation {
+  color: rgba(200, 220, 240, 0.7);
+  line-height: 1.2;
+}
+
+.ann-pressure {
+  color: #5599bb;
+}
+
+.ann-temp {
+  color: #ff9100;
+}
+
+.ann-sal {
+  color: #00e676;
+}
+
+.grid-label {
+  pointer-events: none;
+}

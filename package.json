@@ -1,0 +1,23 @@
+{
+  "name": "argo-visuals",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/three": "^0.182.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "@tweakpane/core": "^2.0.5",
+    "@types/leaflet": "^1.9.21",
+    "leaflet": "^1.9.4",
+    "three": "^0.182.0",
+    "tweakpane": "^4.0.5"
+  }
+}
